@@ -1,0 +1,19 @@
+{
+  "candidateId": "e5fecfd3-caf7-42e5-905d-b4ce4f924c49",
+  "projectId": "brand-apple-ed5580",
+  "runId": "d50017f1-d535-4b3e-9d03-ef6e6e1aff4c",
+  "conversationId": "a1582bb6-b7f9-4ffc-85ef-471151eb8961",
+  "provenance": {
+    "summary": "Detected from context/source-context.md after a successful run.",
+    "detectedAt": 1784087491507
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 10173,
+      "copied": true
+    }
+  ]
+}
